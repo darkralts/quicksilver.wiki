@@ -1,7 +1,5 @@
 ## Installation
 
-> This application currently works only on Linux distros
-
 ### Requirements
 * Python >= 3.6
 * python-dbus
