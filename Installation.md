@@ -9,13 +9,8 @@
 
 
 ### From Source
-First install dbus-python from your distribution's repository.
+you will need python-dbus
 
-##### Debian and Ubuntu
-```sh
-sudo apt install python-dbus
-```
-##### Arch Linux
 ```sh
 sudo pacman -S python-dbus
 ```
