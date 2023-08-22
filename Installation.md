@@ -4,12 +4,11 @@
 
 ### Requirements
 * Python >= 3.6
-* dbus-python
+* python-dbus
 * curses
 
 
 ### From Source
-you will need python-dbus
 
 ```sh
 sudo pacman -S python-dbus
